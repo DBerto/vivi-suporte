@@ -5,12 +5,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta
       http-equiv="Content-Security-Policy"
-      content="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'"
+      content="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'"
     />
-    <title>Vivi · O teu caderno de sítios para iPhone</title>
+    <title>Vivi · O teu caderno de sítios</title>
     <meta
       name="description"
-      content="Guarda os sítios de que gostaste, encontra-os no mapa e partilha os teus favoritos com amigos. Conhece a Vivi, brevemente na App Store."
+      content="Guarda os sítios de que gostaste, encontra-os no mapa e partilha os teus favoritos com amigos. Conhece a Vivi para iPhone e Android."
     />
     <link rel="canonical" href="https://dberto.github.io/vivi-suporte/" />
     <meta property="og:type" content="website" />
@@ -32,6 +32,7 @@
     <link rel="icon" href="assets/favicon.png" type="image/png" />
     <link rel="stylesheet" href="assets/site.css" />
     <link rel="stylesheet" href="assets/landing.css" />
+    <script defer src="assets/store-links.js"></script>
   </head>
   <body>
     <a class="skip" href="#conteudo">Saltar para o conteúdo</a>
@@ -57,8 +58,25 @@
             que gostaste, para lá voltares e os partilhares com quem quiseres.
           </p>
           <div class="actions">
-            <!-- App Store: quando a app for publicada, ligar ambos os avisos à ficha oficial e usar «Descarregar na App Store». -->
-            <span class="store"><i aria-hidden="true"></i>Brevemente na App Store</span>
+            <figure class="store-group">
+              <div class="store-badges">
+                <img
+                  data-store="apple"
+                  src="assets/badges/app-store-badge-pt-pt-black.svg"
+                  width="120"
+                  height="40"
+                  alt="Descarrega na App Store"
+                />
+                <img
+                  data-store="google"
+                  src="assets/badges/google-play-badge-pt.png"
+                  width="646"
+                  height="250"
+                  alt="Disponível no Google Play"
+                />
+              </div>
+              <figcaption>Brevemente</figcaption>
+            </figure>
             <a class="explore" href="#funcionalidades"
               >Explorar a app <span aria-hidden="true">↓</span></a
             >
@@ -213,7 +231,25 @@
       <section class="closing" aria-labelledby="closing-title">
         <h2 id="closing-title">Leva a Vivi na próxima volta.</h2>
         <div class="actions">
-          <span class="store"><i aria-hidden="true"></i>Brevemente na App Store</span>
+          <figure class="store-group">
+            <div class="store-badges">
+              <img
+                data-store="apple"
+                src="assets/badges/app-store-badge-pt-pt-black.svg"
+                width="120"
+                height="40"
+                alt="Descarrega na App Store"
+              />
+              <img
+                data-store="google"
+                src="assets/badges/google-play-badge-pt.png"
+                width="646"
+                height="250"
+                alt="Disponível no Google Play"
+              />
+            </div>
+            <figcaption>Brevemente</figcaption>
+          </figure>
           <a class="explore" href="suporte/">Suporte <span aria-hidden="true">↗</span></a>
         </div>
       </section>
