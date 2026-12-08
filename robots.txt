@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dberto.github.io/vivi-suporte/sitemap.xml
