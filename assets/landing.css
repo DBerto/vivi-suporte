@@ -5,6 +5,10 @@
   padding-block: clamp(2rem, 5vw, 4.75rem);
 }
 
+.intro-copy {
+  min-width: 0;
+}
+
 .intro h1 {
   max-width: none;
   margin-block: 0.85rem 1.25rem;
@@ -32,7 +36,43 @@
   margin-block-start: 1.65rem;
 }
 
-.store,
+.store-group {
+  --badge-height: clamp(47px, 12vw, 52px);
+  width: max-content;
+  max-width: 100%;
+  margin: 0;
+  text-align: center;
+}
+
+.store-badges {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: calc(var(--badge-height) / 2);
+  padding-block: calc(var(--badge-height) / 4);
+}
+
+.store-badges > * {
+  flex: none;
+}
+
+.store-badges img {
+  display: block;
+  width: auto;
+  height: var(--badge-height);
+}
+
+/* A arte ocupa 192 das 250 linhas do PNG oficial. */
+.store-badges [data-store='google'] {
+  height: calc(var(--badge-height) * 250 / 192);
+}
+
+.store-group figcaption {
+  color: var(--muted);
+  font-size: 0.8125rem;
+}
+
 .explore {
   display: inline-flex;
   align-items: center;
@@ -40,34 +80,6 @@
   min-height: 44px;
   font-size: 0.92rem;
   font-weight: 600;
-}
-
-.store {
-  padding: 0.85rem 1.25rem;
-  border-radius: 0.95rem;
-  background: var(--action);
-  color: var(--on-action);
-}
-
-.store i {
-  position: relative;
-  flex: none;
-  width: 0.85rem;
-  height: 1.3rem;
-  border: 1.7px solid currentColor;
-  border-radius: 0.23rem;
-}
-
-.store i::after {
-  content: '';
-  position: absolute;
-  bottom: 1px;
-  left: 25%;
-  width: 50%;
-  border-bottom: 1px solid;
-}
-
-.explore {
   color: var(--ink);
   text-underline-offset: 0.28em;
 }
