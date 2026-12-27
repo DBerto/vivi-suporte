@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://dberto.github.io/vivi-suporte/sitemap.xml
+Sitemap: https://heyvivi.web.app/sitemap.xml

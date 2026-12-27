@@ -1,9 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://dberto.github.io/vivi-suporte/</loc>
-  </url>
-  <url>
-    <loc>https://dberto.github.io/vivi-suporte/suporte/</loc>
-  </url>
+  <url><loc>https://heyvivi.web.app/</loc></url>
+  <url><loc>https://heyvivi.web.app/suporte/</loc></url>
+  <url><loc>https://heyvivi.web.app/privacidade/</loc></url>
+  <url><loc>https://heyvivi.web.app/termos/</loc></url>
 </urlset>
