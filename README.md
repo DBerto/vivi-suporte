@@ -1,10 +1,15 @@
 # Site da Vivi
 
-Site público de apresentação e suporte da app Vivi para iPhone, servido pelo GitHub Pages em https://dberto.github.io/vivi-suporte/.
+Site público da app Vivi para iPhone, em https://heyvivi.web.app/ (Firebase Hosting, site `heyvivi`).
 
-- Página de apresentação: https://dberto.github.io/vivi-suporte/
-- Centro de ajuda (Support URL da App Store): https://dberto.github.io/vivi-suporte/suporte/
+| Página | Ficheiro |
+| --- | --- |
+| Apresentação | `index.html` |
+| Suporte (Support URL da App Store) | `suporte/index.html` |
+| Política de Privacidade | `privacidade/index.html` |
+| Termos de Utilização | `termos/index.html` |
+| Página não encontrada | `404.html` |
 
-A fonte vive no repositório `DBerto/fui-e-gostei`, na pasta `apps/support`. Este repositório é a cópia publicada: para alterar o site, edita a fonte e volta a copiar para aqui os ficheiros públicos (HTML, `suporte/`, `assets/`, `robots.txt`, `sitemap.xml`), sem os testes nem as configurações do monorepo.
+HTML, CSS (`assets/vivi.css`) e JavaScript (`assets/vivi.js`) sem dependências nem passo de build. O cabeçalho e o rodapé repetem-se em cada página: ao mudar um, muda os cinco.
 
-Contacto: [david.berto@hotmail.com](mailto:david.berto@hotmail.com).
+Ver localmente: `firebase serve --only hosting`.

@@ -1,348 +1,175 @@
 <!doctype html>
 <html lang="pt-PT">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta
-      http-equiv="Content-Security-Policy"
-      content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'"
-    />
-    <title>Centro de ajuda da Vivi · Suporte para iOS</title>
-    <meta
-      name="description"
-      content="Encontra ajuda para guardar sítios, partilhar listas, gerir compras e cuidar da tua conta Vivi no iPhone."
-    />
-    <link rel="canonical" href="https://dberto.github.io/vivi-suporte/suporte/" />
-    <meta property="og:type" content="website" />
-    <meta property="og:locale" content="pt_PT" />
-    <meta property="og:title" content="Centro de ajuda da Vivi" />
-    <meta
-      property="og:description"
-      content="As tuas perguntas sobre o caderno de sítios da Vivi no iPhone."
-    />
-    <meta property="og:url" content="https://dberto.github.io/vivi-suporte/suporte/" />
-    <meta
-      property="og:image"
-      content="https://dberto.github.io/vivi-suporte/assets/vivi-procura.webp"
-    />
-    <meta
-      property="og:image:alt"
-      content="A Vivi, uma andorinha de lenço terracota, com uma lupa."
-    />
-    <link rel="icon" href="../assets/favicon.png" type="image/png" />
-    <link rel="stylesheet" href="../assets/site.css" />
-    <script defer src="../assets/search.js"></script>
-  </head>
-  <body>
-    <a class="skip" href="#conteudo">Saltar para o conteúdo</a>
-    <header class="masthead wrap">
-      <a class="brand" href="../" aria-label="Vivi — início"
-        ><img src="../assets/favicon.png" width="36" height="36" alt="" />Vivi<span
-          aria-hidden="true"
-          >.</span
-        ></a
-      >
-      <nav class="site-nav" aria-label="Navegação principal">
-        <a href="../#funcionalidades">A app</a>
-        <a href="../#planos">Planos</a>
-        <a class="nav-support" href="./" aria-current="page">Suporte</a>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>Suporte · Vivi</title>
+  <meta name="description" content="Ajuda para a app Vivi: conta, privacidade, importar do Google Maps, compras e apagar a conta. Contacto direto por email.">
+  <link rel="canonical" href="https://heyvivi.web.app/suporte/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_PT">
+  <meta property="og:site_name" content="Vivi">
+  <meta property="og:title" content="Suporte · Vivi">
+  <meta property="og:description" content="Ajuda para a app Vivi: conta, privacidade, importar do Google Maps, compras e apagar a conta. Contacto direto por email.">
+  <meta property="og:url" content="https://heyvivi.web.app/suporte/">
+  <meta property="og:image" content="https://heyvivi.web.app/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Vivi, o teu caderno de sítios, com o mapa da app num iPhone">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Suporte · Vivi">
+  <meta name="twitter:description" content="Ajuda para a app Vivi: conta, privacidade, importar do Google Maps, compras e apagar a conta. Contacto direto por email.">
+  <meta name="twitter:image" content="https://heyvivi.web.app/assets/og-image.png">
+  <meta name="theme-color" content="#f9f8f1" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#101f18" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="/assets/favicon.png" type="image/png" sizes="64x64">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="/assets/vivi.css">
+  <script src="/assets/vivi.js"></script>
+</head>
+<body>
+  <a class="skip" href="#conteudo">Saltar para o conteúdo</a>
+  <header class="top">
+    <div class="bar glass">
+      <a class="brand" href="/" aria-label="Vivi, página inicial">
+        <img class="on-light" src="/assets/icon.webp" width="32" height="32" alt="">
+        <img class="on-dark" src="/assets/icon-dark.webp" width="32" height="32" alt="">
+        Vivi
+      </a>
+      <nav aria-label="Principal">
+        <a class="wide" href="/#app">A app</a>
+        <a href="/#planos">Planos</a>
+        <a href="/suporte/" aria-current="page">Suporte</a>
       </nav>
-    </header>
-    <main id="conteudo" tabindex="-1" class="wrap">
-      <section class="hero" aria-labelledby="hero-title">
-        <div class="art" aria-hidden="true">
-          <div class="map-paper"></div>
-          <img src="../assets/vivi-procura.webp" width="660" height="660" alt="" />
-        </div>
-        <div class="hero-copy">
-          <p class="eyebrow">Suporte para iOS</p>
-          <h1 id="hero-title">Como podemos ajudar?</h1>
-          <p>Encontra a resposta para a tua dúvida sobre a Vivi.</p>
-          <div id="search" role="search" hidden>
-            <label class="sr-only" for="query">Pesquisar nas perguntas frequentes</label>
-            <div class="search-box">
-              <span class="search-icon" aria-hidden="true"></span>
-              <input
-                id="query"
-                type="search"
-                placeholder="Pesquisar nas perguntas…"
-                autocomplete="off"
-              />
-              <button id="clear" type="button" aria-label="Limpar pesquisa" hidden>×</button>
-            </div>
-            <p
-              class="status"
-              id="status"
-              role="status"
-              data-one="1 pergunta encontrada."
-              data-many="{n} perguntas encontradas."
-              data-none="Nenhuma pergunta encontrada. Experimenta outra palavra ou contacta o suporte."
-            ></p>
-          </div>
-          <a class="contact-jump" href="#contacto">Contactar o suporte</a>
-        </div>
-      </section>
-      <div class="guide">
-        <nav class="index glass" aria-labelledby="index-title">
-          <h2 id="index-title">Nesta página</h2>
-          <ul>
-            <li><a href="#conta">Conta e login</a></li>
-            <li><a href="#sitios">Guardar sítios</a></li>
-            <li><a href="#listas">Listas e partilha</a></li>
-            <li><a href="#importar">Importar do Google Maps</a></li>
-            <li><a href="#planos">Vivi+ e Vivi AI</a></li>
-            <li><a href="#privacidade">Privacidade e apagar conta</a></li>
-            <li><a href="#alertas">Notificações e localização</a></li>
-          </ul>
-        </nav>
-        <section class="questions" aria-labelledby="faq-title" id="perguntas">
-          <h2 id="faq-title">Perguntas frequentes</h2>
-
-          <section class="topic" id="conta">
-            <h3>Conta e login</h3>
-            <details>
-              <summary>Como entro na Vivi com a Apple ou o Google?</summary>
-              <p>
-                No ecrã de entrada, toca em «Continuar com Google» e escolhe a tua conta. Se
-                «Continuar com a Apple» estiver disponível na tua versão para iOS, também podes usar
-                a tua conta Apple. Para voltares ao teu caderno, entra com a mesma conta que usaste
-                da primeira vez.
-              </p>
-            </details>
-            <details>
-              <summary>Para que serve o meu @username?</summary>
-              <p>
-                É o nome único que os teus amigos podem procurar na Vivi para te enviarem um pedido
-                para seguir. Escolhe-o quando entrares pela primeira vez. Podes saltar o passo da
-                fotografia de perfil.
-              </p>
-            </details>
-          </section>
-
-          <section class="topic" id="sitios">
-            <h3>Guardar sítios</h3>
-            <details>
-              <summary>Como guardo um sítio que quero visitar?</summary>
-              <p>
-                Se o caderno estiver vazio, abre «Sítios» e toca em «Guardar o primeiro sítio». Se
-                já tiveres sítios, escreve o nome na pesquisa do caderno. Quando não houver
-                resultados, toca na opção de procurar esse nome para guardar.
-              </p>
-              <p>
-                Confirma o lugar pela morada, escolhe «A visitar» ou «Já fui» e toca em «Guardar
-                sítio».
-              </p>
-            </details>
-            <details>
-              <summary>E se só souber o nome ou o sítio não aparecer no mapa?</summary>
-              <p>
-                Escolhe «Guardar só o nome», escreve o nome e toca em «Rever sítio» para confirmar.
-                O registo fica no caderno. Para aparecer no mapa e poder dar um alerta, precisa de
-                localização. Quando encontrares o lugar certo, abre a ficha e escolhe «Associar a um
-                sítio».
-              </p>
-            </details>
-            <details>
-              <summary>Posso consultar o caderno sem internet?</summary>
-              <p>
-                Sim. Os sítios já guardados neste iPhone continuam disponíveis sem rede. Quando
-                voltares a ter ligação, a Vivi sincroniza as alterações pendentes.
-              </p>
-            </details>
-          </section>
-
-          <section class="topic" id="listas">
-            <h3>Listas e partilha</h3>
-            <details>
-              <summary>Como organizo os meus sítios numa lista?</summary>
-              <p>
-                Se vires «Listas» em «Sítios» ou no Perfil, abre «Nova lista», dá-lhe um nome e
-                escolhe «Criar lista». Usa «Adicionar sítios» para juntar lugares do teu caderno que
-                já estejam sincronizados. Precisas de ligação para editar a lista.
-              </p>
-              <p>
-                No plano grátis podes criar até três listas privadas. Apagar uma lista mantém os
-                sítios no caderno.
-              </p>
-            </details>
-            <details>
-              <summary>Quem pode ver uma lista que partilho por link?</summary>
-              <p>
-                Com Vivi+ ou Vivi AI, abre a lista e escolhe «Partilhar com link». Quem tiver o link
-                pode ver os nomes dos sítios, incluindo os que marcaste «Só para mim». Antes de
-                partilhares, revê as opções: por omissão, as avaliações estão visíveis e as notas
-                estão ocultas.
-              </p>
-              <p>
-                Para desativar o link, escolhe «Parar de partilhar». Se quiseres substituí-lo,
-                «Gerar novo link» desativa o anterior.
-              </p>
-            </details>
-          </section>
-
-          <section class="topic" id="importar">
-            <h3>Importar do Google Maps</h3>
-            <details>
-              <summary>Como trago os meus sítios do Google Maps para a Vivi?</summary>
-              <p>
-                Se aparecer «Importar do Google Maps» no Perfil, abre essa opção. No Google Takeout,
-                usa «Anular seleção», marca «Guardado» e «Maps (os teus locais)» e cria a
-                exportação. Quando receberes o email do Google, descarrega o ficheiro.
-              </p>
-              <p>
-                Volta à Vivi, toca em «Escolher ficheiro» e abre o ZIP, CSV ou JSON. Podes
-                pré-visualizar os sítios gratuitamente, mesmo sem rede. Escolhe as listas e o estado
-                «A visitar» ou «Já fui». Para concluir a importação precisas de ligação e de Vivi+
-                ou Vivi AI.
-              </p>
-            </details>
-            <details>
-              <summary>O que acontece se escolher «Importar só com os nomes»?</summary>
-              <p>
-                Os sítios ficam no caderno por associar, sem enviar dados à Google. Podes
-                associá-los mais tarde na ficha. Se escolheres «Ligar ao Google Maps», a Vivi envia
-                ao seu servidor e à Google o nome, o identificador do Maps e, quando existem, as
-                coordenadas aproximadas do sítio. O ficheiro do Takeout fica sempre no telemóvel.
-              </p>
-            </details>
-          </section>
-
-          <section class="topic" id="planos">
-            <h3>Vivi+ e Vivi AI</h3>
-            <details>
-              <summary>Qual é a diferença entre Vivi grátis, Vivi+ e Vivi AI?</summary>
-              <p>
-                Na Vivi grátis podes guardar sítios sem limite. A Vivi+ é uma compra única vitalícia
-                que acrescenta, entre outros extras, estatísticas e exportação do caderno em PDF e
-                CSV. A Vivi AI é uma subscrição mensal ou anual que inclui a Vivi+. Se já compraste
-                a vitalícia, manténs essa compra quando a AI termina.
-              </p>
-              <p>
-                Quando as compras estiverem disponíveis, abre «Perfil» › «O teu plano» › «Ver
-                planos». Confirma o preço apresentado pela App Store antes de comprar.
-              </p>
-            </details>
-            <details>
-              <summary>Quantos pedidos posso fazer em «Pedir à Vivi»?</summary>
-              <p>
-                Quando esta função está disponível, a Vivi AI inclui 20 pedidos de texto numa janela
-                móvel de 30 dias. Cada pedido volta a ficar disponível 30 dias depois de o usares.
-                Abre «Pergunta-me» em «Sítios» para pedir uma sugestão. Nas versões que permitem
-                pedidos de texto no plano grátis, o limite é de três em cada 24 horas.
-              </p>
-            </details>
-            <details>
-              <summary>Como posso restaurar as minhas compras?</summary>
-              <p>
-                Usa a mesma conta da App Store com que compraste. Na Vivi, abre «Perfil» › «O teu
-                plano» › «Ver planos» e toca em «Restaurar compras». Se a Vivi não encontrar compras
-                para restaurar, confirma qual é a conta da loja que está ativa no iPhone.
-              </p>
-            </details>
-            <details>
-              <summary>Como cancelo a subscrição ou peço um reembolso?</summary>
-              <p>
-                No iPhone, abre «Definições», toca no teu nome e depois em «Subscrições». Escolhe a
-                Vivi AI para gerir a renovação. Se apagares a conta Vivi, a subscrição continua até
-                a cancelares na Apple.
-              </p>
-              <p>
-                A Apple trata dos reembolsos de compras na App Store.
-                <a href="https://reportaproblem.apple.com/">Pedir um reembolso à Apple</a>
-              </p>
-            </details>
-          </section>
-
-          <section class="topic" id="privacidade">
-            <h3>Privacidade e apagar conta</h3>
-            <details>
-              <summary>Como obtenho uma cópia dos meus dados?</summary>
-              <p>
-                No Perfil, abre «Definições» › «Notificações e conta». Na secção «Conta», escolhe
-                «Exportar os meus dados». Esta exportação em JSON está disponível também no plano
-                grátis.
-              </p>
-            </details>
-            <details>
-              <summary>Como apago a minha conta no iPhone?</summary>
-              <p>
-                Abre «Perfil» › «Definições» › «Notificações e conta». Na «Zona de risco», toca em
-                «Apagar conta» e confirma em «Apagar a conta». Se a conta estiver ligada à Apple,
-                volta a autenticar-te com a mesma conta Apple.
-              </p>
-              <p>
-                O apagamento da conta e do caderno é definitivo. Se tiveres uma subscrição, cancela
-                também a renovação nas «Subscrições» da tua conta Apple.
-              </p>
-            </details>
-            <details>
-              <summary>E se não conseguir apagar a conta na app?</summary>
-              <p>
-                Escreve para o contacto indicado na
-                <a href="https://dberto.github.io/vivi-legal/privacidade/"
-                  >Política de Privacidade</a
-                >
-                com o assunto «Pedido de apagamento de conta — Vivi». Também encontras o contacto em
-                «Perfil» › «Ajuda» › «Privacidade, termos e contacto».
-              </p>
-              <p>
-                Podes indicar o teu @username, se o souberes. Revê e envia a mensagem no teu cliente
-                de email. É necessário verificar a tua identidade antes do apagamento. Nunca envies
-                palavras-passe, códigos de autenticação ou tokens.
-              </p>
-            </details>
-          </section>
-
-          <section class="topic" id="alertas">
-            <h3>Notificações e localização</h3>
-            <details>
-              <summary>Como controlo os avisos de pedidos para seguir?</summary>
-              <p>
-                Em «Perfil» › «Definições» › «Notificações e conta», usa o interruptor da secção
-                «Notificações». Podes receber um aviso quando alguém pede para te seguir ou aceita o
-                teu pedido. Se os avisos estiverem bloqueados, revê a permissão de notificações da
-                Vivi nas Definições do iPhone.
-              </p>
-            </details>
-            <details>
-              <summary>Como recebo um aviso ao passar perto de um sítio?</summary>
-              <p>
-                Em «Perfil» › «Definições» › «Alertas de proximidade», liga os alertas e escolhe
-                «Configurar a localização». Com «Durante a utilização», vês os sítios próximos ao
-                abrir a app. Para receber avisos com a app fechada, permite localização exata,
-                acesso «Sempre» e notificações.
-              </p>
-              <p>
-                Podes ajustar a distância, as horas de silêncio e os avisos por dia. A posição exata
-                usada para estes alertas fica no iPhone. Se incluíres sítios de amigos, a Vivi pede
-                apenas os sítios de uma zona aproximada.
-              </p>
-            </details>
-          </section>
-        </section>
+      <button class="theme" type="button" aria-label="Mudar de tema">
+        <svg class="on-light" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"/></svg>
+        <svg class="on-dark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6 7 7M17 17l1.4 1.4M5.6 18.4 7 17M17 7l1.4-1.4"/></svg>
+      </button>
+    </div>
+  </header>
+  <main id="conteudo" tabindex="-1">
+    <div class="wrap">
+    <div class="faq">
+      <div class="page-head">
+        <h1>Suporte</h1>
+        <p class="lead">As dúvidas mais comuns sobre a Vivi. Se a tua não estiver aqui, escreve para <a href="mailto:david.berto@hotmail.com?subject=Ajuda%20com%20a%20Vivi">david.berto@hotmail.com</a>.</p>
+        <nav aria-label="Temas"><ul class="topics">
+          <li><a href="#conta">Conta e início de sessão</a></li>
+          <li><a href="#amigos">Privacidade e amigos</a></li>
+          <li><a href="#importar">Importar do Google Maps</a></li>
+          <li><a href="#compras">Vivi+ e Vivi AI</a></li>
+          <li><a href="#dados">Exportar ou apagar os dados</a></li>
+        </ul></nav>
       </div>
-      <section class="contact-panel" id="contacto" aria-labelledby="contact-title">
-        <div>
-          <h2 id="contact-title">Ainda precisas de ajuda?</h2>
-          <p>Conta-nos em que passo ficaste e o que aparece no teu iPhone.</p>
-        </div>
-        <a class="button" href="mailto:david.berto@hotmail.com?subject=Ajuda%20com%20a%20Vivi"
-          >Escrever ao suporte <span aria-hidden="true">↗</span></a
-        >
+      <section id="conta" aria-labelledby="conta-titulo">
+        <h2 id="conta-titulo">Conta e início de sessão</h2>
+        <details class="glass">
+          <summary>Como entro na Vivi?</summary>
+          <div class="answer"><p>No ecrã de entrada, escolhe «Continuar com a Apple» ou «Continuar com Google». Para voltares ao teu caderno, entra sempre com a mesma conta que usaste da primeira vez.</p></div>
+        </details>
+        <details class="glass">
+          <summary>Entrei e o meu caderno está vazio. Perdi tudo?</summary>
+          <div class="answer"><p>O mais provável é teres entrado com outra conta. Termina sessão em «Definições» e volta a entrar com a que usaste ao início, Apple ou Google. Se o caderno continuar vazio, escreve-nos.</p></div>
+        </details>
+        <details class="glass">
+          <summary>Para que serve o @username?</summary>
+          <div class="answer"><p>É o nome único que os teus amigos procuram para te enviarem um pedido para seguir. Defines o teu quando entras pela primeira vez.</p></div>
+        </details>
+        <details class="glass">
+          <summary>Posso usar a Vivi sem internet?</summary>
+          <div class="answer"><p>Sim. Os sítios guardados no iPhone abrem sem rede e as alterações pendentes sincronizam quando a ligação voltar. Editar listas, importar e «Pedir à Vivi» precisam de internet.</p></div>
+        </details>
       </section>
-    </main>
-    <footer class="footer wrap">
-      <a class="brand" href="../" aria-label="Vivi — início"
-        >Vivi<span aria-hidden="true">.</span></a
-      >
+      <section id="amigos" aria-labelledby="amigos-titulo">
+        <h2 id="amigos-titulo">Privacidade e amigos</h2>
+        <details class="glass">
+          <summary>Quem vê os meus sítios?</summary>
+          <div class="answer"><p>A conta é privada por defeito. Só os amigos que aceitaste veem os sítios que marcares para partilhar com amigos. Os que ficam só para ti não aparecem a mais ninguém na app.</p><p>A exceção são as listas que partilhes por link: quem tiver o link vê o nome de todos os sítios da lista, mesmo dos que são só teus.</p></div>
+        </details>
+        <details class="glass">
+          <summary>Como mudo a privacidade dos novos sítios?</summary>
+          <div class="answer"><p>Em «Definições» › «Privacidade e dados», usa a opção «Só eu». Ligada, cada sítio novo começa privado. Desligada, começa partilhado com amigos. Em cada sítio podes escolher outra coisa.</p></div>
+        </details>
+        <details class="glass">
+          <summary>Como deixo de partilhar uma lista?</summary>
+          <div class="answer"><p>Abre a lista e escolhe «Parar de partilhar». O link deixa de funcionar. «Gerar novo link» também desativa o anterior.</p></div>
+        </details>
+        <details class="glass">
+          <summary>Como bloqueio ou denuncio alguém?</summary>
+          <div class="answer"><p>Podes bloquear e denunciar pessoas na própria app. Se não conseguires, escreve-nos com o @username da pessoa.</p></div>
+        </details>
+      </section>
+      <section id="importar" aria-labelledby="importar-titulo">
+        <h2 id="importar-titulo">Importar do Google Maps</h2>
+        <details class="glass">
+          <summary>Como trago os meus sítios do Google Maps?</summary>
+          <div class="answer"><ol><li>Na Vivi, abre «Definições» › «Importar do Google Maps».</li><li>No Google Takeout, toca em «Anular seleção», marca «Guardado» e «Maps (os teus locais)» e cria a exportação.</li><li>Quando receberes o email do Google, descarrega o ficheiro.</li><li>Volta à Vivi, toca em «Escolher ficheiro» e escolhe as listas que queres trazer.</li></ol><p>Ver o que vai ser importado é grátis. Para concluir precisas de internet e da Vivi+ ou da Vivi AI.</p></div>
+        </details>
+        <details class="glass">
+          <summary>O ficheiro do Google é enviado para algum lado?</summary>
+          <div class="answer"><p>Não. É lido só no teu telemóvel. Se escolheres «Ligar ao Google Maps», enviamos à Google, através do nosso servidor, o nome, o identificador e as coordenadas arredondadas de cada sítio, para o reconhecer. Com «Importar só com os nomes», nada vai para a Google.</p></div>
+        </details>
+        <details class="glass">
+          <summary>O ficheiro do Takeout ainda não chegou. É normal?</summary>
+          <div class="answer"><p>É. O Google pode demorar de minutos a algumas horas a preparar a exportação e avisa-te por email quando estiver pronta.</p></div>
+        </details>
+      </section>
+      <section id="compras" aria-labelledby="compras-titulo">
+        <h2 id="compras-titulo">Vivi+ e Vivi AI</h2>
+        <details class="glass">
+          <summary>Qual é a diferença entre os planos?</summary>
+          <div class="answer"><p>A Vivi grátis guarda sítios sem limite. A Vivi+ custa 2,49 €, uma única vez, e acrescenta importar do Google Maps, estatísticas e exportar o caderno em PDF ou CSV.</p><p>A Vivi AI é uma subscrição de 1,49 € por mês ou 12,49 € por ano. Inclui tudo da Vivi+ e 20 pedidos em «Pedir à Vivi» a cada 30 dias.</p></div>
+        </details>
+        <details class="glass">
+          <summary>Quantos pedidos posso fazer em «Pedir à Vivi»?</summary>
+          <div class="answer"><p>No plano grátis, 3 por dia. Com a Vivi AI, 20 em cada 30 dias: cada pedido volta a ficar livre 30 dias depois de o fazeres.</p></div>
+        </details>
+        <details class="glass">
+          <summary>Como restauro as minhas compras?</summary>
+          <div class="answer"><p>Confirma que o iPhone está com a mesma conta da App Store com que compraste. Depois, em «Definições» › «Planos da Vivi», toca em «Restaurar compras». Serve para a Vivi+ e para a Vivi AI.</p></div>
+        </details>
+        <details class="glass">
+          <summary>Como cancelo a Vivi AI?</summary>
+          <div class="answer"><p>No iPhone, abre as Definições, toca no teu nome e depois em «Subscrições». Cancela pelo menos 24 horas antes do fim do período. Apagar a conta da Vivi não cancela a subscrição.</p></div>
+        </details>
+        <details class="glass">
+          <summary>Como peço um reembolso?</summary>
+          <div class="answer"><p>Os reembolsos das compras na App Store são tratados pela Apple, em <a href="https://reportaproblem.apple.com/">reportaproblem.apple.com</a>.</p></div>
+        </details>
+      </section>
+      <section id="dados" aria-labelledby="dados-titulo">
+        <h2 id="dados-titulo">Exportar ou apagar os dados</h2>
+        <details class="glass">
+          <summary>Como exporto os meus dados?</summary>
+          <div class="answer"><p>Em «Definições» › «Privacidade e dados», escolhe «Exportar os meus dados». Recebes um ficheiro JSON com o perfil, o caderno e o resto dos teus dados. É grátis em todos os planos.</p><p>Exportar o caderno em PDF ou CSV, para ler ou imprimir, faz parte da Vivi+.</p></div>
+        </details>
+        <details class="glass">
+          <summary>Como apago a minha conta?</summary>
+          <div class="answer"><p>Em «Definições» › «Privacidade e dados», escolhe «Apagar conta». Se entraste com a Apple, tens de confirmar com a mesma conta Apple. O apagamento é definitivo.</p><p>Se tiveres a Vivi AI, cancela também a subscrição nas definições do iPhone.</p></div>
+        </details>
+        <details class="glass">
+          <summary>Não consigo apagar a conta na app. E agora?</summary>
+          <div class="answer"><p>Envia um email para <a href="mailto:david.berto@hotmail.com?subject=Pedido%20de%20apagamento%20de%20conta%20%E2%80%94%20Vivi">david.berto@hotmail.com</a>, se possível com o teu @username. Antes de apagar, temos de confirmar que a conta é tua. Não envies palavras-passe nem códigos.</p></div>
+        </details>
+      </section>
+    </div>
+    <section class="deep contact" id="contacto" aria-labelledby="contacto-titulo">
+      <h2 id="contacto-titulo">Fala connosco</h2>
+      <p>Diz-nos em que passo ficaste, o modelo do iPhone e o que aparece no ecrã. Uma captura ajuda.</p>
+      <a class="button" href="mailto:david.berto@hotmail.com?subject=Ajuda%20com%20a%20Vivi">Escrever ao suporte</a>
+    </section>
+    </div>
+  </main>
+  <footer class="foot">
+    <div class="wrap">
       <nav aria-label="Suporte e informação legal">
-        <a href="./">Suporte</a>
-        <a href="https://dberto.github.io/vivi-legal/privacidade/">Política de Privacidade</a>
-        <a href="https://dberto.github.io/vivi-legal/termos/">Termos de Utilização</a>
-        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/"
-          >EULA da Apple</a
-        >
+        <a href="/suporte/" aria-current="page">Suporte</a>
+        <a href="/privacidade/">Privacidade</a>
+        <a href="/termos/">Termos</a>
       </nav>
-    </footer>
-  </body>
+      <a href="mailto:david.berto@hotmail.com">david.berto@hotmail.com</a>
+    </div>
+  </footer>
+</body>
 </html>
