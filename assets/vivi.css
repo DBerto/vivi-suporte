@@ -254,7 +254,8 @@ html:not(.js) .theme { display: none; }
 /* Sócios Fundadores */
 .founders { display: grid; gap: 24px; margin-top: 32px; padding: 28px 24px; border-radius: 28px; }
 .founders > div p { margin-top: 12px; color: var(--ink-2); max-width: 30em; }
-.founders > div .founder-no { margin-top: 20px; color: var(--clay); font-size: 3rem; font-weight: 600; font-variant-numeric: tabular-nums; line-height: 1; }
+.founder-party { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px; margin-top: 12px; }
+.founders > div .founder-no { margin-top: 0; color: var(--clay); font-size: 3rem; font-weight: 600; font-variant-numeric: tabular-nums; line-height: 1; }
 .founders dl > div { padding-block: 16px; border-top: 1px solid var(--line); }
 .founders dl > div:last-child { padding-bottom: 0; }
 .founders dt { font-weight: 600; }
@@ -264,11 +265,25 @@ html:not(.js) .theme { display: none; }
   .founders dl > div:first-child { padding-top: 0; border-top: 0; }
 }
 
+/* Mascote: decorativa, sempre no fluxo para nunca tapar texto. */
+.mascot { display: block; flex: none; }
+.mascot img { width: 128px; height: auto; }
+.mascot-hero { justify-self: end; }
+.mascot-notes { justify-self: center; }
+.mascot-party img { width: 156px; }
+@media (min-width: 860px) {
+  .mascot img { width: 168px; }
+  .mascot-party img { width: 192px; }
+}
+
 /* Privacidade */
 .deep { padding: 40px 24px; border-radius: 28px; background: var(--deep); color: var(--on-deep); }
 .deep ul { display: grid; gap: 24px; padding: 0; margin-block: 32px; list-style: none; }
 .deep li { color: var(--on-deep-2); }
 .deep strong { display: block; color: var(--on-deep); font-weight: 600; }
+.deep-foot { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px; }
+/* Fundo claro nos dois temas: a andorinha escura perdia-se no verde do bloco. */
+.mascot-keep { margin-left: auto; padding: 8px; border-radius: 50%; background: var(--on-deep); }
 .deep :focus-visible { outline-color: var(--on-deep); }
 @media (min-width: 860px) {
   .deep { padding: 64px; }
