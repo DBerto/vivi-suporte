@@ -242,12 +242,38 @@ html:not(.js) .theme { display: none; }
 .plan + .plan { border-top: 1px solid var(--line); }
 .price { font-size: 1.25rem; font-weight: 600; font-variant-numeric: tabular-nums; }
 .price small { display: block; color: var(--ink-2); font-size: 0.9375rem; font-weight: 400; }
-.plan p:last-child { margin-top: 4px; color: var(--ink-2); max-width: 36em; }
+.plan p:not(.price, .tag) { margin-top: 4px; color: var(--ink-2); max-width: 36em; }
 .menu + .note { margin-top: 20px; max-width: 44em; }
 @media (min-width: 720px) {
   .menu { padding: 12px 40px; }
   .plan { grid-template-columns: 1fr auto; padding-block: 28px; }
   .price { grid-area: 1 / 2 / 3 / 3; text-align: right; }
+}
+.tag { justify-self: start; margin-top: 8px; padding: 4px 12px; border-radius: 14px; background: var(--mint); color: var(--on-mint); font-size: 0.875rem; font-weight: 600; line-height: 1.45; }
+
+/* Sócios Fundadores */
+.founders { display: grid; gap: 24px; margin-top: 32px; padding: 28px 24px; border-radius: 28px; }
+.founders > div p { margin-top: 12px; color: var(--ink-2); max-width: 30em; }
+.founder-party { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px; margin-top: 12px; }
+.founders > div .founder-no { margin-top: 0; color: var(--clay); font-size: 3rem; font-weight: 600; font-variant-numeric: tabular-nums; line-height: 1; }
+.founders dl > div { padding-block: 16px; border-top: 1px solid var(--line); }
+.founders dl > div:last-child { padding-bottom: 0; }
+.founders dt { font-weight: 600; }
+.founders dd { margin-top: 4px; color: var(--ink-2); }
+@media (min-width: 720px) {
+  .founders { grid-template-columns: 5fr 6fr; gap: 48px; padding: 40px; }
+  .founders dl > div:first-child { padding-top: 0; border-top: 0; }
+}
+
+/* Mascote: decorativa, sempre no fluxo para nunca tapar texto. */
+.mascot { display: block; flex: none; }
+.mascot img { width: 128px; height: auto; }
+.mascot-hero { justify-self: end; }
+.mascot-notes { justify-self: center; }
+.mascot-party img { width: 156px; }
+@media (min-width: 860px) {
+  .mascot img { width: 168px; }
+  .mascot-party img { width: 192px; }
 }
 
 /* Privacidade */
@@ -255,6 +281,9 @@ html:not(.js) .theme { display: none; }
 .deep ul { display: grid; gap: 24px; padding: 0; margin-block: 32px; list-style: none; }
 .deep li { color: var(--on-deep-2); }
 .deep strong { display: block; color: var(--on-deep); font-weight: 600; }
+.deep-foot { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px; }
+/* Fundo claro nos dois temas: a andorinha escura perdia-se no verde do bloco. */
+.mascot-keep { margin-left: auto; padding: 8px; border-radius: 50%; background: var(--on-deep); }
 .deep :focus-visible { outline-color: var(--on-deep); }
 @media (min-width: 860px) {
   .deep { padding: 64px; }
