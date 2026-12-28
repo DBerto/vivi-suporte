@@ -21,12 +21,12 @@
   <meta name="twitter:title" content="Vivi · O teu caderno de sítios">
   <meta name="twitter:description" content="Guarda os restaurantes, cafés e tascas onde foste e os que os teus amigos recomendaram. Em breve na App Store.">
   <meta name="twitter:image" content="https://heyvivi.web.app/assets/og-image.png">
-  <meta name="theme-color" content="#f9f8f1" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#101f18" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#faf7ef" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0e201f" media="(prefers-color-scheme: dark)">
   <link rel="icon" href="/assets/favicon.png" type="image/png" sizes="64x64">
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
-  <link rel="stylesheet" href="/assets/vivi.css?v=3">
-  <script src="/assets/vivi.js"></script>
+  <link rel="stylesheet" href="/assets/vivi.css?v=4">
+  <script src="/assets/vivi.js?v=4"></script>
 </head>
 <body>
   <a class="skip" href="#conteudo">Saltar para o conteúdo</a>
@@ -40,8 +40,8 @@
       <nav aria-label="Principal">
         <a class="wide" href="/#app">A app</a>
         <a href="/funcionalidades/">Funcionalidades</a>
-        <a class="mid" href="/#planos">Planos</a>
         <a href="/suporte/">Suporte</a>
+        <a class="plans-link" href="/#planos">Planos</a>
       </nav>
       <button class="theme" type="button" aria-label="Mudar de tema">
         <svg class="on-light" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"/></svg>
@@ -51,145 +51,74 @@
   </header>
   <main id="conteudo" tabindex="-1">
     <section class="hero" aria-labelledby="titulo">
-    <svg class="hero-map" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-      <defs>
-        <pattern id="q1" width="46" height="30" patternUnits="userSpaceOnUse" patternTransform="rotate(-14)"><path d="M0 0H46M0 0V30" fill="none" stroke="var(--street)" stroke-width="5"/></pattern>
-        <pattern id="q2" width="34" height="52" patternUnits="userSpaceOnUse" patternTransform="rotate(22)"><path d="M0 0H34M0 0V52" fill="none" stroke="var(--street)" stroke-width="5"/></pattern>
-        <pattern id="q3" width="62" height="40" patternUnits="userSpaceOnUse" patternTransform="rotate(38)"><path d="M0 0H62M0 0V40" fill="none" stroke="var(--street)" stroke-width="5"/></pattern>
-      </defs>
-      <path fill="url(#q1)" d="M0 0H620L700 380 560 900H0Z"/>
-      <path fill="url(#q2)" d="M620 0H1080L1010 330 700 380Z"/>
-      <path fill="url(#q3)" d="M1080 0H1440V420L700 900H560L700 380 1010 330Z"/>
-      <g fill="var(--park)"><path d="M598 150 700 118 742 262 640 300Z"/><path d="M1108 70 1210 96 1186 196 1092 172Z"/><path d="M330 420 432 396 470 488 372 520Z"/><path d="M930 470 996 452 1010 520 946 534Z"/></g>
-      <path fill="var(--water)" d="M0 812C240 800 470 806 650 772S930 690 1040 604 1240 420 1440 250V900H0Z"/>
-      <g fill="none" stroke="var(--avenue)" stroke-width="13" stroke-linecap="round" stroke-linejoin="round">
-        <path d="M690 -20 720 300 830 560 880 690"/><path d="M-20 330 330 372 720 300 1010 236 1460 60"/><path d="M1000 -20 960 250 905 470 880 690"/><path d="M720 300 560 520 520 790"/><path d="M-20 780C240 770 470 776 640 744S910 664 1020 578 1220 396 1460 200"/><path d="M200 -20 330 372 300 780"/>
-      </g>
-      <path class="wing" transform="translate(812 150) scale(0.46)" d="M40 128 C30 116 4 94 6 62 C8 30 36 6 74 2 C92 0 100 8 92 16 C88 22 82 26 76 28 C90 28 100 36 94 46 C90 54 82 56 74 58 C86 62 92 72 84 80 C78 86 70 86 64 88 C70 94 68 102 60 108 C54 116 46 122 40 128 Z"/><path class="wing open" transform="translate(1236 150) scale(0.46)" d="M40 128 C30 116 4 94 6 62 C8 30 36 6 74 2 C92 0 100 8 92 16 C88 22 82 26 76 28 C90 28 100 36 94 46 C90 54 82 56 74 58 C86 62 92 72 84 80 C78 86 70 86 64 88 C70 94 68 102 60 108 C54 116 46 122 40 128 Z"/><path class="wing open" transform="translate(770 560) scale(0.46)" d="M40 128 C30 116 4 94 6 62 C8 30 36 6 74 2 C92 0 100 8 92 16 C88 22 82 26 76 28 C90 28 100 36 94 46 C90 54 82 56 74 58 C86 62 92 72 84 80 C78 86 70 86 64 88 C70 94 68 102 60 108 C54 116 46 122 40 128 Z"/><path class="wing" transform="translate(1262 430) scale(0.46)" d="M40 128 C30 116 4 94 6 62 C8 30 36 6 74 2 C92 0 100 8 92 16 C88 22 82 26 76 28 C90 28 100 36 94 46 C90 54 82 56 74 58 C86 62 92 72 84 80 C78 86 70 86 64 88 C70 94 68 102 60 108 C54 116 46 122 40 128 Z"/>
-    </svg>
-    <div class="wrap">
-      <div class="hero-text">
-        <h1 id="titulo">O teu caderno de sítios</h1>
-        <p class="lead">Guarda os restaurantes, cafés e tascas onde foste e os que os teus amigos recomendaram. Quando alguém perguntar «onde vamos jantar?», já tens resposta.</p>
-        <div class="actions">
-          <span class="soon glass">Em breve na App Store</span>
-          <a class="text-link" href="#app">Ver a app por dentro</a>
+      <div class="wrap">
+        <div class="hero-text">
+          <p class="label"><svg class="wing" viewBox="-4 -4 108 138" width="22" height="28" aria-hidden="true"><path d="M40 128 C30 116 4 94 6 62 C8 30 36 6 74 2 C92 0 100 8 92 16 C88 22 82 26 76 28 C90 28 100 36 94 46 C90 54 82 56 74 58 C86 62 92 72 84 80 C78 86 70 86 64 88 C70 94 68 102 60 108 C54 116 46 122 40 128 Z"/></svg> Vivi para iPhone</p>
+          <h1 id="titulo">O teu caderno<br>de <em>sítios.<svg viewBox="0 0 240 18" aria-hidden="true"><path d="M2 14Q96 -8 238 9Q239 12 232 12Q118 4 5 17Z"/></svg></em></h1>
+          <p class="lead">Guarda os sítios onde já foste e os que queres conhecer. Junta as recomendações dos amigos e vê tudo no mapa.</p>
+          <div class="actions">
+            <span class="soon"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><rect x="6" y="1" width="12" height="22" rx="3"/><path d="M10 4h4m-3 16h2"/></svg>Em breve na App Store</span>
+            <a class="text-link" href="/funcionalidades/">Explorar funcionalidades</a>
+          </div>
         </div>
-        <picture class="mascot mascot-hero" aria-hidden="true">
-          <source type="image/webp" srcset="/assets/vivi/vivi-ola.webp">
-          <img src="/assets/vivi/vivi-ola.png" width="480" height="480" loading="lazy" decoding="async" alt="">
-        </picture>
+        <div class="scene">
+          <svg class="route" viewBox="0 0 560 600" aria-hidden="true">
+            <path d="M89 409C-24 293 7 125 100 149S119 244 79 183S139 42 233 68M360 527C493 553 569 426 501 332"/>
+            <circle cx="501" cy="332" r="7"/>
+          </svg>
+          <div class="phone">
+            <picture>
+              <source type="image/webp" srcset="/assets/screenshots/01-mapa.webp">
+              <img src="/assets/screenshots/01-mapa.jpg" width="780" height="1696" fetchpriority="high" decoding="async" alt="Ecrã do mapa da Vivi num iPhone, com sítios guardados no centro de Lisboa">
+            </picture>
+          </div>
+          <img class="hello" src="/assets/vivi/vivi-ola.webp" width="480" height="480" alt="">
+          <div class="alert glass" aria-hidden="true">
+            <img src="/assets/icon.webp" width="42" height="42" alt="">
+            <div><b>Café da Praça</b><span>Quero ir · a 150 m</span></div>
+          </div>
+        </div>
       </div>
-      <div class="phone">
-      <picture>
-        <source type="image/webp" srcset="/assets/screenshots/01-mapa.webp">
-        <img src="/assets/screenshots/01-mapa.jpg" width="780" height="1696" fetchpriority="high" decoding="async" alt="Ecrã do mapa da Vivi num iPhone, com sítios guardados no centro de Lisboa">
-      </picture>
-    </div>
-    </div>
     </section>
 
     <section class="section wrap" id="app" aria-labelledby="app-titulo">
-    <h2 id="app-titulo">Por dentro da Vivi</h2>
-    <div class="stage">
-      <div class="tabs glass" role="tablist" aria-label="Áreas da app" hidden>
-        <button type="button" role="tab" id="tab-mapa" aria-controls="painel-mapa" aria-selected="true"><svg class="wing" viewBox="-4 -4 108 138" width="22" height="28" aria-hidden="true"><path d="M40 128 C30 116 4 94 6 62 C8 30 36 6 74 2 C92 0 100 8 92 16 C88 22 82 26 76 28 C90 28 100 36 94 46 C90 54 82 56 74 58 C86 62 92 72 84 80 C78 86 70 86 64 88 C70 94 68 102 60 108 C54 116 46 122 40 128 Z"/></svg><span>Mapa</span></button>
-        <button type="button" role="tab" id="tab-sitios" aria-controls="painel-sitios" aria-selected="false" tabindex="-1"><svg class="wing" viewBox="-4 -4 108 138" width="22" height="28" aria-hidden="true"><path d="M40 128 C30 116 4 94 6 62 C8 30 36 6 74 2 C92 0 100 8 92 16 C88 22 82 26 76 28 C90 28 100 36 94 46 C90 54 82 56 74 58 C86 62 92 72 84 80 C78 86 70 86 64 88 C70 94 68 102 60 108 C54 116 46 122 40 128 Z"/></svg><span>Sítios</span></button>
-        <button type="button" role="tab" id="tab-ficha" aria-controls="painel-ficha" aria-selected="false" tabindex="-1"><svg class="wing" viewBox="-4 -4 108 138" width="22" height="28" aria-hidden="true"><path d="M40 128 C30 116 4 94 6 62 C8 30 36 6 74 2 C92 0 100 8 92 16 C88 22 82 26 76 28 C90 28 100 36 94 46 C90 54 82 56 74 58 C86 62 92 72 84 80 C78 86 70 86 64 88 C70 94 68 102 60 108 C54 116 46 122 40 128 Z"/></svg><span>Ficha</span></button>
-        <button type="button" role="tab" id="tab-pedir" aria-controls="painel-pedir" aria-selected="false" tabindex="-1"><svg class="wing" viewBox="-4 -4 108 138" width="22" height="28" aria-hidden="true"><path d="M40 128 C30 116 4 94 6 62 C8 30 36 6 74 2 C92 0 100 8 92 16 C88 22 82 26 76 28 C90 28 100 36 94 46 C90 54 82 56 74 58 C86 62 92 72 84 80 C78 86 70 86 64 88 C70 94 68 102 60 108 C54 116 46 122 40 128 Z"/></svg><span>Pedir<span class="wide-tab"> à Vivi</span></span></button>
-        <button type="button" role="tab" id="tab-listas" aria-controls="painel-listas" aria-selected="false" tabindex="-1"><svg class="wing" viewBox="-4 -4 108 138" width="22" height="28" aria-hidden="true"><path d="M40 128 C30 116 4 94 6 62 C8 30 36 6 74 2 C92 0 100 8 92 16 C88 22 82 26 76 28 C90 28 100 36 94 46 C90 54 82 56 74 58 C86 62 92 72 84 80 C78 86 70 86 64 88 C70 94 68 102 60 108 C54 116 46 122 40 128 Z"/></svg><span>Listas</span></button>
+      <p class="label">Por dentro da Vivi</p>
+      <h2 id="app-titulo">Onde vamos <em>jantar?</em></h2>
+      <div class="journal">
+        <article class="entry glass">
+          <h3>O teu caderno pessoal</h3>
+          <p>Já foste ou queres ir? Guarda a morada, a fotografia, o preço por pessoa e os pratos que vale a pena repetir.</p>
+          <img src="/assets/vivi/vivi-caderno.webp" width="480" height="480" loading="lazy" alt="">
+        </article>
+        <article class="entry glass">
+          <h3>Mapa e «Perto de mim»</h3>
+          <p>Vê os teus sítios e os que os amigos partilharam contigo. Com os alertas de proximidade, a Vivi avisa-te quando passas perto de um sítio em «Quero ir».</p>
+          <img src="/assets/funcionalidades/vivi-alerts.webp" width="640" height="480" loading="lazy" alt="">
+        </article>
+        <article class="entry conversation glass">
+          <div>
+            <h3>Pedir à Vivi AI</h3>
+            <p>A Vivi procura primeiro no teu caderno e nos sítios que os teus amigos partilharam. Se não chegar, procura à tua volta.</p>
+            <p class="note">As respostas são geradas por inteligência artificial e podem falhar. Confirma o sítio antes de ires.</p>
+          </div>
+          <div class="mock stack chat" role="img" aria-label="Ilustração de um pedido à Vivi: «Um café calmo para trabalhar». A mascote Vivi responde «Encontrei estes para ti» e mostra três sítios: Café da Praça, no teu caderno; Padaria do Largo, dos teus amigos; Café do Jardim, perto de ti."><p class="chip on ask">Um café calmo para trabalhar</p><div class="reply"><img src="/assets/funcionalidades/vivi-procura.webp" width="400" height="400" loading="lazy" decoding="async" alt=""><p class="chip">Encontrei estes para ti:</p></div><div class="m-row"><p><b>Café da Praça</b></p><span class="chip">No teu caderno</span></div><div class="m-row"><p><b>Padaria do Largo</b></p><span class="chip">Dos teus amigos</span></div><div class="m-row"><p><b>Café do Jardim</b></p><span class="chip">Perto de ti</span></div></div>
+        </article>
+        <article class="entry weekend glass">
+          <div>
+            <h3>Um fim de semana com amigos</h3>
+            <p>Espreita no feed os sítios que os teus amigos guardaram. Façam uma lista em conjunto ou escolhe uma cidade e pede à Vivi um roteiro para o fim de semana.</p>
+            <a class="text-link" href="/funcionalidades/#listas">Descobrir listas e roteiros</a>
+          </div>
+          <img src="/assets/funcionalidades/vivi-voo.webp" width="640" height="480" loading="lazy" alt="">
+        </article>
       </div>
-      <div class="panels">
-    <div class="panel is-on" id="painel-mapa">
-      <div>
-        <h3>Tudo o que guardaste, no mapa</h3>
-        <p>Os teus sítios e os que os amigos partilharam contigo aparecem no mesmo mapa. O pin da Vivi é uma asa, e lê-se de relance.</p>
-    <ul class="legend"><li><svg class="wing" viewBox="-4 -4 108 138" width="22" height="28" aria-hidden="true"><path d="M40 128 C30 116 4 94 6 62 C8 30 36 6 74 2 C92 0 100 8 92 16 C88 22 82 26 76 28 C90 28 100 36 94 46 C90 54 82 56 74 58 C86 62 92 72 84 80 C78 86 70 86 64 88 C70 94 68 102 60 108 C54 116 46 122 40 128 Z"/></svg> Já fui</li><li><svg class="wing open" viewBox="-4 -4 108 138" width="22" height="28" aria-hidden="true"><path d="M40 128 C30 116 4 94 6 62 C8 30 36 6 74 2 C92 0 100 8 92 16 C88 22 82 26 76 28 C90 28 100 36 94 46 C90 54 82 56 74 58 C86 62 92 72 84 80 C78 86 70 86 64 88 C70 94 68 102 60 108 C54 116 46 122 40 128 Z"/></svg> Quero ir</li></ul>
-      </div>
-      <div class="phone">
-      <picture>
-        <source type="image/webp" srcset="/assets/screenshots/01-mapa.webp">
-        <img src="/assets/screenshots/01-mapa.jpg" width="780" height="1696" loading="lazy" decoding="async" alt="Mapa de Lisboa na Vivi, com sítios guardados na Baixa e em Cacilhas marcados com pins em forma de asa">
-      </picture>
-    </div>
-    </div>
-    <div class="panel" id="painel-sitios">
-      <div>
-        <h3>Já fui, quero ir</h3>
-        <p>Cada sítio fica num de dois lados: os que já conheces e os que tens em vista. Filtra, pesquisa pelo nome e encontra aquela tasca de que já não te lembravas.</p>
-      </div>
-      <div class="phone">
-      <picture>
-        <source type="image/webp" srcset="/assets/screenshots/02-sitios.webp">
-        <img src="/assets/screenshots/02-sitios.jpg" width="780" height="1696" loading="lazy" decoding="async" alt="Ecrã «Os meus sítios» com 8 sítios guardados, os filtros Todos, Já fui e Quero ir, e as entradas Prado e Taberna da Rua das Flores">
-      </picture>
-    </div>
-    </div>
-    <div class="panel" id="painel-ficha">
-      <div>
-        <h3>O que pediste e se valeu a pena</h3>
-        <p>Notas, avaliação, fotografia, morada, preço por pessoa e visitas. Aponta os pratos, para da próxima vez saberes o que repetir.</p>
-      </div>
-      <div class="phone island">
-      <picture>
-        <source type="image/webp" srcset="/assets/screenshots/03-ficha.webp">
-        <img src="/assets/screenshots/03-ficha.jpg" width="780" height="1696" loading="lazy" decoding="async" alt="Ficha do restaurante Prado, em Lisboa, com 5 em 5, morada, notas pessoais, última visita, preço por pessoa e três pratos comentados">
-      </picture>
-    </div>
-    </div>
-    <div class="panel" id="painel-pedir">
-      <div>
-        <h3>Pergunta por palavras tuas</h3>
-        <p>«Um café calmo para trabalhar.» A Vivi procura primeiro no teu caderno e nos sítios que os teus amigos partilharam. Se não chegar, procura à tua volta.</p>
-    <p>As respostas são geradas por inteligência artificial e podem falhar. Confirma o sítio antes de ires.</p>
-      </div>
-      <div class="mock stack chat" role="img" aria-label="Ilustração de um pedido à Vivi: «Um café calmo para trabalhar». A mascote Vivi responde «Encontrei estes para ti» e mostra três sítios: Café da Praça, no teu caderno; Padaria do Largo, dos teus amigos; Café do Jardim, perto de ti."><p class="chip on ask">Um café calmo para trabalhar</p><div class="reply"><img src="/assets/funcionalidades/vivi-procura.webp" width="400" height="400" loading="lazy" decoding="async" alt=""><p class="chip">Encontrei estes para ti:</p></div><div class="m-row"><p><b>Café da Praça</b></p><span class="chip">No teu caderno</span></div><div class="m-row"><p><b>Padaria do Largo</b></p><span class="chip">Dos teus amigos</span></div><div class="m-row"><p><b>Café do Jardim</b></p><span class="chip">Perto de ti</span></div></div>
-    </div>
-    <div class="panel" id="painel-listas">
-      <div>
-        <h3>Roteiros para enviar aos amigos</h3>
-        <p>Junta os jantares de Lisboa ou os cafés do fim de semana numa lista e partilha-a por link. Quem o receber abre-o mesmo sem ter conta.</p>
-      </div>
-      <div class="phone island">
-      <picture>
-        <source type="image/webp" srcset="/assets/screenshots/05-listas.webp">
-        <img src="/assets/screenshots/05-listas.jpg" width="780" height="1696" loading="lazy" decoding="async" alt="Ecrã «As minhas listas» com as listas «Jantares em Lisboa», de 5 sítios, e «Cafés de especialidade», de 2 sítios">
-      </picture>
-    </div>
-    </div>
-      </div>
-    </div>
-    <p class="see-all"><a class="text-link" href="/funcionalidades/">Ver todas as funcionalidades</a></p>
-    </section>
-
-    <section class="section wrap" aria-labelledby="mais-titulo">
-    <h2 id="mais-titulo">O resto do caderno</h2>
-    <div class="more">
-      <div class="seals">
-        <div class="seal-row">
-          <img src="/assets/selos/restaurantes.svg" width="96" height="96" loading="lazy" alt="Selo Restaurantes, nível ouro">
-          <img src="/assets/selos/cafes.svg" width="96" height="96" loading="lazy" alt="Selo Cafés, nível prata">
-          <img src="/assets/selos/cidades.svg" width="96" height="96" loading="lazy" alt="Selo Cidades, nível bronze">
-          <img src="/assets/selos/fora-de-casa.svg" width="96" height="96" loading="lazy" alt="Selo Fora de casa, nível platina">
-        </div>
-        <h3>Selos de exploração</h3>
-        <p class="muted">Cada café novo, cada cidade e cada nota contam. São dez selos, e todos sobem de bronze a platina à medida que o caderno cresce.</p>
-        <picture class="mascot mascot-notes" aria-hidden="true">
-          <source type="image/webp" srcset="/assets/vivi/vivi-caderno.webp">
-          <img src="/assets/vivi/vivi-caderno.png" width="480" height="480" loading="lazy" decoding="async" alt="">
-        </picture>
-      </div>
-      <dl class="facts">
-        <div><dt>Amigos, só os que aceitares</dt><dd>A tua conta nasce privada. Quem te quiser seguir tem de pedir, e em cada sítio escolhes se o partilhas ou se fica só para ti.</dd></div>
-        <div><dt>Importar do Google Maps</dt><dd>Traz as listas que já lá tinhas, com a Vivi+. O ficheiro do Google é lido no teu telemóvel e não sai de lá.</dd></div>
-        <div><dt>Funciona offline</dt><dd>O caderno abre sem rede. O que mudares entretanto sincroniza quando a ligação voltar.</dd></div>
-      </dl>
-    </div>
+      <p class="see-all"><a class="text-link" href="/funcionalidades/">Ver todas as funcionalidades</a></p>
     </section>
 
     <section class="section wrap" id="planos" aria-labelledby="planos-titulo">
+    <p class="label">Começa grátis</p>
     <h2 id="planos-titulo">Planos e preços</h2>
-    <div class="menu glass">
+    <div class="menu">
       <div class="plan">
         <h3>Vivi Grátis</h3>
         <p class="price">0 €</p>
@@ -199,13 +128,11 @@
         <h3>Vivi+</h3>
         <p class="price">2,49 € <small>compra única vitalícia</small></p>
         <p>Importar do Google Maps, estatísticas, exportar o caderno em PDF ou CSV e até 50 listas.</p>
-        <p class="tag">Sócio Fundador · 1.º ano, até&nbsp;31&nbsp;dez&nbsp;2027</p>
       </div>
       <div class="plan">
         <h3>Vivi AI</h3>
         <p class="price">1,49 €/mês <small>ou 12,49 €/ano, com 7 dias grátis</small></p>
         <p>Tudo da Vivi+ e 20 pedidos em «Pedir à Vivi» a cada 30 dias. Renova-se automaticamente até cancelares.</p>
-        <p class="tag">Sócio Fundador · 1.º ano, até&nbsp;31&nbsp;dez&nbsp;2027</p>
       </div>
     </div>
     <p class="note">Os preços podem variar com o país e a moeda. Vale o que a App Store mostrar antes de confirmares a compra.</p>
@@ -233,7 +160,7 @@
     <div class="deep">
       <h2 id="privacidade-titulo">O caderno é teu</h2>
       <ul>
-        <li><strong>Privada por defeito</strong> Ninguém vê o que guardas até aceitares um amigo e decidires partilhar.</li>
+        <li><strong>Privada por defeito</strong> Escolhes os amigos que aceitas e o que partilhas com eles.</li>
         <li><strong>Sem anúncios nem rastreio</strong> A Vivi não tem publicidade, não usa ferramentas de análise de terceiros e não vende dados.</li>
         <li><strong>Sais quando quiseres</strong> Exportas os teus dados e apagas a conta na própria app, em qualquer plano.</li>
       </ul>
@@ -249,6 +176,11 @@
   </main>
   <footer class="foot">
     <div class="wrap">
+      <a class="brand" href="/" aria-label="Vivi, página inicial">
+        <img class="on-light" src="/assets/icon.webp" width="32" height="32" alt="">
+        <img class="on-dark" src="/assets/icon-dark.webp" width="32" height="32" alt="">
+        Vivi
+      </a>
       <nav aria-label="Suporte e informação legal">
         <a href="/suporte/">Suporte</a>
         <a href="/privacidade/">Privacidade</a>

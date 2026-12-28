@@ -27,36 +27,44 @@
     const toc = document.querySelector('.toc');
     if (toc && matchMedia('(min-width: 960px)').matches) toc.open = true;
 
-    const list = document.querySelector('.tabs');
-    if (!list) return;
-    list.hidden = false;
-    const tabs = [...list.children];
-    const panels = tabs.map((tab) => document.getElementById(tab.getAttribute('aria-controls')));
-    const select = (index) => {
-      tabs.forEach((tab, i) => {
-        const on = i === index;
-        tab.setAttribute('aria-selected', on);
-        tab.tabIndex = on ? 0 : -1;
-        panels[i].classList.toggle('is-on', on);
-      });
+    const cats = document.querySelector('.cats');
+    if (!cats) return;
+
+    const header = document.querySelector('.top');
+    const strip = cats.querySelector('ul');
+    const links = [...strip.querySelectorAll('a')];
+    const sections = links.map(link => document.getElementById(link.hash.slice(1)));
+    // Atualiza a folha local sem criar atributos style nem blocos de CSS inline.
+    const sheet = document.querySelector('link[rel="stylesheet"]').sheet;
+    const sizes = sheet.cssRules[sheet.insertRule(':root {}', sheet.cssRules.length)].style;
+    let active;
+    const showCategory = (resized = false) => {
+      const limit = cats.getBoundingClientRect().bottom + 32;
+      let index = 0;
+      while (index + 1 < sections.length && sections[index + 1].getBoundingClientRect().top <= limit) index++;
+      const link = links[index];
+      if (link !== active) {
+        active?.removeAttribute('aria-current');
+        active = link;
+        link.setAttribute('aria-current', 'location');
+      } else if (!resized) return;
+      const box = link.getBoundingClientRect();
+      const viewport = strip.getBoundingClientRect();
+      if (box.left < viewport.left || box.right > viewport.right) {
+        strip.scrollLeft += box.left - viewport.left - Math.max(6, (strip.clientWidth - box.width) / 2);
+      }
     };
-    panels.forEach((panel, i) => {
-      panel.setAttribute('role', 'tabpanel');
-      panel.setAttribute('aria-labelledby', tabs[i].id);
-      panel.tabIndex = 0;
-    });
-    list.addEventListener('click', (event) => {
-      const index = tabs.indexOf(event.target.closest('button'));
-      if (index >= 0) select(index);
-    });
-    list.addEventListener('keydown', (event) => {
-      const now = tabs.indexOf(document.activeElement);
-      const next = { ArrowRight: now + 1, ArrowLeft: now - 1, Home: 0, End: tabs.length - 1 }[event.key];
-      if (next === undefined) return;
-      event.preventDefault();
-      const index = (next + tabs.length) % tabs.length;
-      select(index);
-      tabs[index].focus();
-    });
+    const measure = () => {
+      const style = getComputedStyle(header);
+      const inset = Math.max(parseFloat(style.top), parseFloat(style.marginTop));
+      sizes.setProperty('--header-bottom', Math.ceil(inset + header.getBoundingClientRect().height) + 'px');
+      sizes.setProperty('--cats-height', Math.ceil(cats.getBoundingClientRect().height) + 'px');
+      showCategory(true);
+    };
+    measure();
+    const observer = new ResizeObserver(measure);
+    observer.observe(header);
+    observer.observe(cats);
+    window.addEventListener('scroll', () => showCategory(), { passive: true });
   });
 })();
