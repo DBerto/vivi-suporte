@@ -216,6 +216,9 @@ html:not(.js) .theme { display: none; }
 .panel > div:first-child { display: grid; gap: 12px; align-content: center; }
 .panel h3 { font-size: clamp(1.5rem, 1.3rem + 1vw, 2.125rem); letter-spacing: -0.015em; }
 .panel p { color: var(--on-mint-2); max-width: 30em; }
+/* Ilustração no lugar do iPhone: largura próxima da dos outros painéis. */
+.panel .chat { flex-wrap: nowrap; width: 100%; max-width: 320px; margin: 0 auto; font-size: 0.9375rem; }
+.panel .chat p:not(.ask) { color: var(--ink); }
 .legend { display: flex; flex-wrap: wrap; gap: 8px; padding: 0; margin-top: 4px; list-style: none; font-weight: 600; }
 .legend li { display: flex; align-items: center; gap: 10px; padding: 7px 18px 7px 12px; border-radius: 20px; background: var(--glass-solid); color: var(--ink); }
 .legend .wing { height: 26px; }
@@ -385,6 +388,7 @@ html:has(.cats) { scroll-padding-top: 152px; }
 .big h3 { font-size: clamp(1.5rem, 1.3rem + 1vw, 2.125rem); letter-spacing: -0.015em; }
 .big .tag { background: var(--glass-solid); color: var(--ink); }
 .big .phone { margin-block: auto; }
+.upcoming { display: inline-block; margin-left: 6px; padding: 3px 10px; border: 1px solid var(--glass-edge); border-radius: 99px; background: var(--glass-solid); box-shadow: 0 0 0 1px var(--glass-ring), inset 0 1px 0 var(--glass-edge); color: var(--clay); font-size: 0.75rem; font-weight: 600; line-height: 1.45; letter-spacing: 0; white-space: nowrap; vertical-align: middle; }
 .art { width: min(100%, 300px); height: auto; margin: auto auto 0; }
 .art.small { width: 144px; }
 .feat .seal-row { width: 100%; margin: auto 0 0; }
