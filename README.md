@@ -17,9 +17,9 @@ Ver localmente: `firebase serve --only hosting`.
 
 ## Email de contacto
 
-Está escrito em cada página (os links `mailto:` funcionam sem JavaScript). Para o trocar em todo o lado, incluindo neste comando, muda só `NOVO` e corre na raiz:
+O email público é `heyvivi.app@gmail.com`. Está escrito em cada página (os links `mailto:` funcionam sem JavaScript). Para o trocar em todo o lado, incluindo neste comando, muda só `NOVO` e corre na raiz:
 
 ```sh
-ATUAL='david.berto@hotmail.com' NOVO='email-novo'
+ATUAL='heyvivi.app@gmail.com' NOVO='email-novo'
 git grep -lF "$ATUAL" | xargs sed -i '' "s/$ATUAL/$NOVO/g"
 ```
